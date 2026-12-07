@@ -1,0 +1,31 @@
+{
+  "payload": {
+    "schema": 2,
+    "productId": "technologies.serenmind.clinical",
+    "channel": "beta",
+    "appVersion": "2.1.0-rc.7.3.9",
+    "patchVersion": "0.0.0",
+    "revision": 0,
+    "createdAt": "2026-12-07T18:26:50.822Z",
+    "expiresAt": "2027-01-06T18:26:50.822Z",
+    "releaseNotes": "Nenhum hotfix visual publicado para esta versão base.",
+    "archive": {
+      "url": "",
+      "size": 0,
+      "sha256": ""
+    },
+    "files": []
+  },
+  "signatures": [
+    {
+      "role": "release",
+      "keyId": "bd702fd97668d2a8b4b923a994f0ef4b72b33296e508bd1c074abbb4b1e9c8ba",
+      "signature": "OyOWzcoeADD3+1u7amWxKKzQEX2YszT+8LW6ijO7tqCd8hEzTEJBUsT4BGqqSuSC+mHYsTjDRie/F0dGkx6TCg=="
+    },
+    {
+      "role": "approval",
+      "keyId": "9ec0570472dd27cd1a9dc9b0206d777371e914a1358368154a6ddfbbf3ef6ef1",
+      "signature": "trTP3wOlz+ShQNaeiOW/subB3S3W6H0Eh6pbxqSrdJ63GhwObXhhgx7Kxl0OsNM4+PFX3hfpnL3BWY1j9KcYDg=="
+    }
+  ]
+}
