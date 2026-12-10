@@ -4,21 +4,21 @@
     "productId": "technologies.serenmind.clinical",
     "channel": "beta",
     "appVersion": "2.1.0-rc.7.3.9",
-    "patchVersion": "7.3.9.1",
-    "revision": 1,
-    "createdAt": "2026-12-07T18:43:11.904Z",
-    "expiresAt": "2027-01-06T18:43:11.904Z",
-    "releaseNotes": "Correção do alinhamento vertical da Sidebar flutuante e da logo no macOS.",
+    "patchVersion": "7.3.12.1",
+    "revision": 2,
+    "createdAt": "2026-12-10T13:06:28.913Z",
+    "expiresAt": "2027-01-09T13:06:28.913Z",
+    "releaseNotes": "Correção de contraste dos ícones da Sidebar no modo compacto",
     "archive": {
-      "url": "https://github.com/costayuri120-ai/SerenMind-Clinical-Updates/releases/download/v2.1.0-rc.7.3.9/serenmind-hotfix-1.zip",
-      "size": 4159,
-      "sha256": "5830c07c3a63647b57c23e9e0390637ff227c57447fbb914dbbcf49db1a10a8a"
+      "url": "https://github.com/costayuri120-ai/SerenMind-Clinical-Updates/releases/download/v2.1.0-rc.7.3.9/serenmind-hotfix-2.zip",
+      "size": 4420,
+      "sha256": "2cf6d012c65ef9802f88874aa8ecfbaa52d19589902d2ecbda1d65d413ec1664"
     },
     "files": [
       {
-        "path": "web/desktop/desktop-shell.css",
-        "size": 18388,
-        "sha256": "c8bfeaa594b9b1266405aac2de6a14871b2b5ef2ffadf8cd01f31166df903c41"
+        "path": "web/seren-sidebar-floating-rc733.css",
+        "size": 28617,
+        "sha256": "aaf5f6ae8918bb43bfe8241dd65a25ca664839e7cdd740de0504dfcffb6e7246"
       }
     ]
   },
@@ -26,12 +26,12 @@
     {
       "role": "release",
       "keyId": "bd702fd97668d2a8b4b923a994f0ef4b72b33296e508bd1c074abbb4b1e9c8ba",
-      "signature": "Z4czl7cT5OTInfyapvQcYwgSLkvvwLxejoG+vWPmOfhF0LlBW5xHECdevIx/vBz5UGxsHW6PJzP0tbZcHS+5BA=="
+      "signature": "r1t+QOU/MQBwpkZ62HJXalXboe+UWk9gm6DJroo1lGW8qlC4+sdxbrtF1tviTiyRj9r86QkFYm1U+9VI60KjBw=="
     },
     {
       "role": "approval",
       "keyId": "9ec0570472dd27cd1a9dc9b0206d777371e914a1358368154a6ddfbbf3ef6ef1",
-      "signature": "E37CkB7tXQMfOsLJPH9zbyO/th3t+dH9cEB0pbTOAFILyq+hAEUED0iSrbCqdpKPVW+fwAjPEssmroXo2X6uCQ=="
+      "signature": "xtfJbGzid8P2efnBYArbCcf/norkJo7hk6ROZQrtVWnmhmxERJlriNm+qfiBk7wwrgltr2Ty9ItGU6olBm01Dw=="
     }
   ]
 }
